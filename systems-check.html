@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Systems-Thinking Readiness Check | Stragentech</title>
+<meta name="description" content="Twelve questions on how problems travel through your business. See where the loop breaks, what to fix first, and whether you are ready to automate. No signup.">
+<link rel="canonical" href="https://stragentech.com/systems-check.html">
+<script>
+(function(){try{var t=localStorage.getItem('stragentech-theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f8f9fb;--card:#fff;--ink:#0d1117;--body:#3f4757;--muted:#5f6878;--line:#dfe3e9;--line2:#c3cad4;
+--teal:#00b87a;--tealtx:#00714b;--tealbg:#e8faf3;--amber:#c97a08;--ambertx:#8a5200;--red:#cf4436;--redtx:#a93226;--btn:#0d1117;--btntx:#fff;
+--serif:'Instrument Serif',Georgia,serif;--sans:'DM Sans',system-ui,sans-serif}
+[data-theme="dark"]{--bg:#0d1117;--card:#151b24;--ink:#f3f5f8;--body:#c4cad4;--muted:#98a1b0;--line:#28303c;--line2:#3d4756;
+--tealtx:#3ddba6;--tealbg:#0f2a22;--amber:#e7a13a;--ambertx:#f0b55e;--red:#ea6c5e;--redtx:#f58d81;--btn:#00b87a;--btntx:#07130e}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);font-size:17px;line-height:1.6;color:var(--body);background:var(--bg);-webkit-font-smoothing:antialiased}
+a{color:var(--tealtx)}
+:focus-visible{outline:3px solid var(--teal);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+header{border-bottom:1px solid var(--line);background:var(--card)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;min-height:64px;gap:16px}
+.brand{font-weight:600;color:var(--ink);text-decoration:none;letter-spacing:.01em}
+.brand b{color:var(--tealtx);font-weight:600}
+.hnav{display:flex;gap:18px;align-items:center;font-size:15px}
+.hnav a{color:var(--body);text-decoration:none}.hnav a:hover{text-decoration:underline}
+.theme{background:none;border:1px solid var(--line2);border-radius:6px;color:var(--body);font:inherit;font-size:14px;padding:6px 12px;cursor:pointer}
+h1,h2,h3.serif{font-family:var(--serif);font-weight:400;color:var(--ink);line-height:1.1;text-wrap:balance}
+h1{font-size:clamp(2.4rem,5vw,3.9rem);max-width:15ch}
+.intro{padding:56px 0 36px}
+.intro p{max-width:60ch;margin-top:18px;font-size:18px}
+.intro .small{font-size:15px;color:var(--muted);margin-top:12px}
+.plant{display:flex;gap:14px;align-items:flex-start;margin-top:26px;max-width:640px;border:1px solid var(--line2);border-radius:8px;background:var(--card);padding:16px 18px;cursor:pointer}
+.plant input{width:20px;height:20px;margin-top:3px;accent-color:var(--teal);flex:none}
+.plant strong{color:var(--ink);font-weight:600;display:block}.plant span span{font-size:15px}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:56px;align-items:start}
+.grid>*{min-width:0}
+.side{position:sticky;top:24px;padding-top:4px}
+.side h2{font-size:1.5rem;margin-bottom:6px}.side p{font-size:15px;color:var(--muted);margin-bottom:8px}
+.area{border-top:1px solid var(--line2);padding:28px 0 12px}
+.area>h2{font-size:2rem}.area>p{margin-top:6px;max-width:60ch}
+fieldset{border:0;margin:26px 0;min-width:0}
+legend{font-weight:600;color:var(--ink);font-size:18px;line-height:1.4;padding:0;max-width:60ch}
+.eg{font-size:15px;color:var(--muted);margin:4px 0 0;max-width:62ch}
+.opts{display:grid;gap:8px;margin-top:14px}
+.opt{display:flex;gap:12px;align-items:flex-start;border:1px solid var(--line);border-radius:6px;background:var(--card);padding:12px 14px;cursor:pointer;font-size:16px;line-height:1.45}
+.opt:hover{border-color:var(--line2)}
+.opt input{accent-color:var(--teal);width:18px;height:18px;margin-top:2px;flex:none}
+.opt:has(input:checked){border-color:var(--teal);background:var(--tealbg);color:var(--ink)}
+.opt.ns{background:none;border-style:dashed;color:var(--muted)}
+.go{border-top:1px solid var(--line2);padding:28px 0 72px;display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+.btn{display:inline-block;border:1px solid var(--btn);background:var(--btn);color:var(--btntx);font:inherit;font-weight:600;padding:13px 24px;border-radius:6px;cursor:pointer;text-decoration:none}
+.btn.alt{background:none;color:var(--ink);border-color:var(--line2)}
+.msg{font-size:15px;color:var(--muted)}
+svg text{font-family:var(--sans)}
+.loop{width:100%;height:auto;display:block}
+.found{display:grid;gap:8px;margin-top:4px}
+.fb{display:flex;justify-content:space-between;gap:12px;font-size:15px;color:var(--ink);border-bottom:5px solid var(--line2);padding-bottom:5px}
+.fb.holds{border-color:var(--teal)}.fb.strained{border-bottom-style:dashed;border-color:var(--amber)}.fb.broken{border-bottom-style:dotted;border-color:var(--red)}
+.st{font-weight:600}.st.holds{color:var(--tealtx)}.st.strained{color:var(--ambertx)}.st.broken{color:var(--redtx)}.st.none{color:var(--muted);font-weight:400}
+#results{display:none;padding:52px 0 72px}
+#results h1{max-width:26ch;font-size:clamp(2.1rem,4vw,3.1rem)}
+.lead{font-size:19px;max-width:62ch;margin-top:16px}
+.rg{display:grid;grid-template-columns:minmax(0,420px) minmax(0,1fr);gap:56px;margin-top:40px;align-items:start}
+.track{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:28px 0 0;max-width:760px;list-style:none}
+.track li{border-top:6px solid var(--line2);padding-top:10px;font-size:15px;color:var(--muted)}
+.track strong{display:block;color:var(--ink);font-weight:600;font-size:17px}
+.track .done{border-color:var(--teal)}.track .now{border-color:var(--teal);color:var(--body)}.track .now strong::after{content:" (you are here)";font-weight:400;color:var(--tealtx)}
+.sec{margin-top:48px}.sec h2{font-size:2rem;margin-bottom:14px}
+.rg .sec:first-child{margin-top:0}
+.trap{margin-top:16px;padding:16px 0 0;border-top:1px solid var(--line)}.trap h3,.move h3{color:var(--ink);font-size:18px;font-weight:600;line-height:1.35}
+.trap p,.move p{margin-top:5px;max-width:64ch}
+.moves{list-style:none;counter-reset:m}
+.move{counter-increment:m;display:grid;grid-template-columns:44px 1fr;padding:18px 0;border-top:1px solid var(--line)}
+.move::before{content:counter(m);font-family:var(--serif);font-size:2rem;line-height:1;color:var(--tealtx)}
+.why{font-size:15px;color:var(--muted)}
+.plain{padding-left:20px;max-width:66ch}.plain li{margin:6px 0}
+.cta{margin-top:52px;border:1px solid var(--line2);border-radius:8px;background:var(--card);padding:28px 30px}
+.cta h2{font-size:1.8rem}.cta p{margin:8px 0 18px;max-width:60ch}
+.acts{display:flex;gap:12px;flex-wrap:wrap}
+details{margin-top:36px;border-top:1px solid var(--line2);padding-top:16px;max-width:760px}
+summary{cursor:pointer;font-weight:600;color:var(--ink)}details p,details li{margin-top:10px;font-size:16px}details ul{padding-left:20px}
+footer{border-top:1px solid var(--line);padding:26px 0;font-size:15px;color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@media(max-width:900px){.grid,.rg{grid-template-columns:minmax(0,1fr);gap:28px}.side{display:none}.intro{padding:36px 0 20px}.rg .map{max-width:420px}}
+@media(max-width:520px){.wrap{padding:0 16px}.hide-s{display:none}.track li{font-size:14px}.track strong{font-size:16px}.cta{padding:22px 18px}.btn{width:100%;text-align:center}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{header,.acts,.cta,footer{display:none}body{background:#fff;font-size:12pt}#results{display:block!important;padding:0}.trap,.move{break-inside:avoid}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="brand" href="https://stragentech.com">STRAGEN<b>TECH</b></a>
+  <nav class="hnav" aria-label="Main"><a href="https://stragentech.com/tools.html">All free tools</a><a class="hide-s" href="https://stragentech.com/#contact">Contact</a><button class="theme" id="theme" type="button">Dark</button></nav>
+</div></header>
+
+<main class="wrap">
+<div id="quiz">
+  <section class="intro">
+    <h1>Will your next fix hold, or just move the problem?</h1>
+    <p>Most operational problems live between teams and systems, not inside one. This check follows a problem through your business: who sees it, who decides, who acts, and whether anything is learned. It shows where that loop breaks and what to fix before you automate it.</p>
+    <p class="small"><span id="qcount">12 questions, about 4 minutes.</span> No signup. Your answers stay in this browser.</p>
+    <label class="plant"><input type="checkbox" id="plant"><span><strong>We run a plant, a lab or connected equipment</strong><span>Adds four questions on the link between office IT and equipment controls (OT).</span></span></label>
+  </section>
+  <div class="grid">
+    <form id="form" novalidate></form>
+    <aside class="side" aria-label="Your loop so far"><h2>Your loop so far</h2><p id="prog" aria-live="polite"></p><div id="liveMap"></div></aside>
+  </div>
+</div>
+<section id="results" tabindex="-1" aria-label="Your results"></section>
+</main>
+<footer><div class="wrap">Built by <a href="https://stragentech.com">Stragentech</a>, a fractional CTO practice led by Bilal Khan.</div></footer>
+
+<script>
+(function(){
+'use strict';
+/* Each option scores 0, 33, 67, 100. "Not sure" scores 0 and is reported as a blind spot.
+   gate:true = must score 67+ before automating. */
+var AREAS=[
+ {id:'see',name:'See',intro:'How quickly a problem reaches someone who can do something about it.'},
+ {id:'decide',name:'Decide',intro:'Whether people agree on what matters most, and who makes the call.'},
+ {id:'act',name:'Act',intro:'What happens after the alarm, the report or the complaint.'},
+ {id:'learn',name:'Learn',intro:'Whether a fix changes the system or only clears the symptom.'},
+ {id:'connections',name:'Connections',intro:'What depends on what, and what happens when a piece goes missing.'},
+ {id:'change',name:'Change',intro:'Whether you can alter one part without surprising the others.'},
+ {id:'boundary',name:'Plant boundary',intro:'How office IT and equipment controls affect each other.',plant:true}
+];
+var Q=[
+ {id:'see1',a:'see',t:'A problem starts that will hurt a customer or a shipment. How long before someone who can act on it knows?',eg:'An order stuck between two systems, or a report that quietly stopped updating.',egp:'A machine drifting out of tolerance, or a line starved by the step before it.',
+  o:['We usually hear from the customer','Days, at the next report or meeting','Within the same day or shift','Within minutes, and it reaches the right person'],
+  gap:'Problems reach you late',move:'Pick the one failure that costs you most. Work out where it is first visible, and send that signal straight to the person who can act.'},
+ {id:'see2',a:'see',t:'Two teams bring numbers for the same thing to a meeting. What happens?',eg:'Orders shipped, hours spent, stock on hand.',egp:'Output, scrap, downtime or stock on hand.',
+  o:['They disagree and we argue about whose is right','Someone reconciles them by hand each time','They mostly match, with known exceptions','They come from one agreed source'],
+  gap:'No agreed set of numbers',move:'Choose the five numbers you run the business on. Give each one source, one definition and one owner.'},
+ {id:'dec1',a:'decide',t:'Ask each department head what most limits how much you can deliver. What do you get?',eg:'The step everything else waits for, such as approvals, onboarding or one specialist.',egp:'The step everything else waits for, such as one machine, changeovers or inspection.',
+  o:['A different answer from each','Two or three competing answers','Broad agreement, not backed by data','The same answer, and the data shows it'],
+  gap:'No agreement on the real constraint',move:'Follow ten recent orders or jobs from start to finish and note where each one waited. The longest wait is your constraint. Aim the next investment there.'},
+ {id:'dec2',a:'decide',gate:true,t:'A problem crosses two teams or systems. Who owns it until it is solved?',eg:'A billing error caused by a sales-system change.',egp:'A line stops and it could be the network, the sensor or the machine, at 2 a.m.',
+  o:['No one, so it bounces','Whoever shouts loudest or cares most','Usually clear, after some discussion','A named owner, decided in advance, including after hours'],
+  gap:'Cross-team problems have no owner',move:'List the five problems that most often cross teams. Name one owner for each, with authority to pull in others, and an after-hours contact.'},
+ {id:'act1',a:'act',t:'A report or alert says something is wrong. What normally happens next?',eg:'A dashboard turns red, or a weekly report shows a drop.',egp:'An alarm fires, or a trend shows equipment wearing out.',
+  o:['Often nothing, because we get too many','Someone notices and follows up if they have time','A person is assigned and it is tracked','A defined response starts, and we confirm it worked'],
+  gap:'Signals do not lead to action',move:'Take your ten most frequent alerts. For each, write the action it should trigger and who takes it. Switch off any alert with no answer.'},
+ {id:'act2',a:'act',t:'How much say do the people doing the work have in the tools and alerts they use?',eg:'Support, finance and operations staff.',egp:'Operators, technicians and shift leads.',
+  o:['None, tools arrive finished','They are trained after the decision','They test and comment before launch','They help design them, and changes follow'],
+  gap:'Tools are designed away from the work',move:'Sit with two people who do the work for half a day before the next tool decision. Record every workaround you see.'},
+ {id:'lrn1',a:'learn',t:'The same problem comes back a third time. What is your usual response?',eg:'The same data fix every month end.',egp:'The same part failing, or the same fault being reset.',
+  o:['Fix it again','Fix it faster, because we know how','Look for the cause, when time allows','Find the cause, change the process, and check it stayed fixed'],
+  gap:'Repeat problems are patched, not solved',move:'Choose one repeat problem. Find what allows it, change that, and put a date in the diary 60 days out to check it has not returned.'},
+ {id:'lrn2',a:'learn',t:'An improvement project finishes. How do you judge whether it worked?',eg:'A new system, an automation or a process change.',egp:'New equipment, a sensor rollout or a faster cell.',
+  o:['It launched, so it worked','The team that ran it says it is better','That team’s own numbers improved','The end result improved: delivery, margin or customer outcome'],
+  gap:'Success is judged locally',move:'Before the next project starts, write down which end result should move, by how much, and by when. Check it on that date.'},
+ {id:'con1',a:'connections',gate:true,t:'A core system goes down right now. Do you know what else stops?',eg:'Your ERP, CRM, sign-in service or main database.',egp:'Your ERP, a server, the network or a license server that a line depends on.',
+  o:['We would find out as things break','One or two people would know','It is written down, though partly out of date','It is mapped, current and used in planning'],
+  gap:'Dependencies are not mapped',move:'Map the five systems you could least afford to lose. For each, list what feeds it, what depends on it, and who knows how it works.'},
+ {id:'con2',a:'connections',gate:true,t:'Could your most important work continue for four hours without that system?',eg:'Taking orders, serving customers, paying people.',egp:'Running the line, recording quality data, shipping product.',
+  o:['No, everything stops','Possibly, by improvising','Yes, there is a manual method that people know','Yes, and we have tested it in the past year'],
+  gap:'No tested way to keep working',move:'Write a one-page fallback for your most important process and run it for an hour on a quiet day. Fix what goes wrong.'},
+ {id:'chg1',a:'change',t:'Before changing a system or process, how do you check what else it will affect?',eg:'A software upgrade or a new approval step.',egp:'A patch, a controller change or a new sensor on the network.',
+  o:['We do not, we fix what breaks','We ask around informally','We review it for the big changes','Every change gets a short cross-team check'],
+  gap:'Knock-on effects are a surprise',move:'Add three questions to every change: what does this touch, who needs to know, and how would we tell it went wrong?'},
+ {id:'chg2',a:'change',gate:true,t:'A change goes badly. How quickly can you get back to where you were?',eg:'Restoring the previous version or settings.',egp:'Restoring the previous program, recipe or settings.',
+  o:['We may not be able to','With a lot of effort and some luck','Usually within a day','Quickly, using steps we have practiced'],
+  gap:'Changes cannot be reversed safely',move:'For your three riskiest systems, write the steps to go back, confirm the backup exists, and practice one restore.'},
+ {id:'p1',a:'boundary',plant:true,gate:true,t:'How separate are your office network and your equipment network?',
+  o:['They are the same network','Separate in places, with links we have not documented','Separated by a firewall, with some exceptions','Separated, with only listed traffic allowed through'],
+  gap:'Office and equipment networks are not separated',move:'List every connection between the office and equipment networks. Remove the ones nobody needs and put a firewall on the rest, during a planned stop.'},
+ {id:'p2',a:'boundary',plant:true,gate:true,t:'How do equipment vendors connect remotely?',
+  o:['Always-on access, or we do not control it','Shared logins that we switch on when asked','Named logins with multi-factor sign-in','Named, time-limited, approved each time and logged'],
+  gap:'Vendor remote access is loosely controlled',move:'Turn off always-on vendor access. Require a named login with multi-factor sign-in, opened for a set time and logged.'},
+ {id:'p3',a:'boundary',plant:true,gate:true,t:'Could you restore a failed controller or operator screen from your own backup?',
+  o:['We have no backups of those programs','The integrator or vendor probably has one','We hold backups but have not tested a restore','We hold offline copies and have tested a restore'],
+  gap:'Controller backups are missing',move:'Collect current copies of every controller program and operator-screen project, store one set offline, and test a restore on spare hardware.'},
+ {id:'p4',a:'boundary',plant:true,gate:true,t:'What do you do about equipment computers that can no longer be updated?',
+  o:['We do not know how many we have','We know, and accept the risk','They are listed and isolated from other systems','They are isolated, with a funded replacement plan'],
+  gap:'Unsupported equipment computers are exposed',move:'List every unsupported computer and controller, isolate each one, and set a replacement order based on what a failure would stop.'}
+];
+var PTS=[0,33,67,100],ans={},done=false;
+var $=function(i){return document.getElementById(i)};
+function plant(){return $('plant').checked}
+function qs(){return Q.filter(function(q){return !q.plant||plant()})}
+function areas(){return AREAS.filter(function(a){return !a.plant||plant()})}
+function val(id){var v=ans[id];return v===undefined?null:(v==='ns'?0:PTS[v])}
+function mean(l){return l.length?l.reduce(function(a,b){return a+b},0)/l.length:null}
+function areaScore(id){var l=qs().filter(function(q){return q.a===id});var v=l.map(function(q){return val(q.id)});return v.indexOf(null)>-1?null:mean(v)}
+function state(s){return s===null?'none':s>=67?'holds':s>33?'strained':'broken'}
+var WORD={none:'not answered',holds:'holds',strained:'strained',broken:'broken'};
+function ga(n,p){if(typeof window.gtag==='function')window.gtag('event',n,p)}
+
+function renderForm(){
+  var h='';
+  areas().forEach(function(a){
+    h+='<section class="area"><h2>'+a.name+'</h2><p>'+a.intro+'</p>';
+    qs().filter(function(q){return q.a===a.id}).forEach(function(q){
+      var eg=plant()&&q.egp?q.egp:q.eg;
+      h+='<fieldset id="f-'+q.id+'"><legend>'+q.t+'</legend>'+(eg?'<p class="eg">For example: '+eg+'</p>':'')+'<div class="opts">';
+      q.o.concat(['Not sure']).forEach(function(o,i){
+        var v=i===4?'ns':String(i),c=String(ans[q.id])===v?' checked':'';
+        h+='<label class="opt'+(i===4?' ns':'')+'"><input type="radio" name="'+q.id+'" value="'+v+'"'+c+'><span>'+o+'</span></label>';
+      });
+      h+='</div></fieldset>';
+    });
+    h+='</section>';
+  });
+  h+='<div class="go"><button class="btn" type="submit">Show where the loop breaks</button><span class="msg" id="msg" role="status"></span></div>';
+  $('form').innerHTML=h;
+}
+/* Loop drawing: four arcs. Line style as well as color carries the state. */
+function pt(r,d){var t=(d-90)*Math.PI/180;return (200+r*Math.cos(t)).toFixed(1)+' '+(200+r*Math.sin(t)).toFixed(1)}
+function loopSVG(){
+  var arcs=[['see',-37,37],['decide',53,127],['act',143,217],['learn',233,307]],s='',desc=[];
+  arcs.forEach(function(x){
+    var st=state(areaScore(x[0])),nm=AREAS.filter(function(a){return a.id===x[0]})[0].name,mid=(x[1]+x[2])/2;
+    var col={none:'var(--line2)',holds:'var(--teal)',strained:'var(--amber)',broken:'var(--red)'}[st];
+    var dash={none:'',holds:'',strained:'20 9',broken:'5 15'}[st];
+    s+='<path d="M'+pt(150,x[1])+' A150 150 0 0 1 '+pt(150,x[2])+'" fill="none" stroke="'+col+'" stroke-width="'+(st==='none'?6:14)+'"'+(dash?' stroke-dasharray="'+dash+'"':'')+'/>';
+    var e=x[2]+1,ac=st==='none'?'var(--line2)':col;
+    s+='<path d="M'+pt(162,e)+' L'+pt(150,e+6.5)+' L'+pt(138,e)+' Z" fill="'+ac+'"/>';
+    var t=(mid-90)*Math.PI/180,tx=200+92*Math.cos(t),ty=200+98*Math.sin(t);
+    s+='<text x="'+tx.toFixed(0)+'" y="'+ty.toFixed(0)+'" text-anchor="middle" font-size="21" font-weight="600" fill="var(--ink)">'+nm+'</text>';
+    s+='<text x="'+tx.toFixed(0)+'" y="'+(ty+20).toFixed(0)+'" text-anchor="middle" font-size="15" fill="'+({none:'var(--muted)',holds:'var(--tealtx)',strained:'var(--ambertx)',broken:'var(--redtx)'}[st])+'">'+(st==='none'?'':WORD[st])+'</text>';
+    desc.push(nm+' '+WORD[st]);
+  });
+  return '<svg class="loop" viewBox="25 25 350 350" role="img" aria-label="Loop: '+desc.join(', ')+'">'+s+'</svg>';
+}
+function foundation(){
+  return '<div class="found">'+areas().slice(4).map(function(a){var st=state(areaScore(a.id));
+    return '<div class="fb '+st+'"><span>'+a.name+'</span><span class="st '+st+'">'+WORD[st]+'</span></div>'}).join('')+'</div>';
+}
+function live(){
+  var l=qs(),n=l.filter(function(q){return ans[q.id]!==undefined}).length;
+  $('prog').textContent=n+' of '+l.length+' answered';
+  $('liveMap').innerHTML=loopSVG()+foundation();
+  $('qcount').textContent=l.length+' questions, about '+(plant()?5:4)+' minutes.';
+}
+function evaluate(){
+  var l=qs(),total=mean(l.map(function(q){return val(q.id)}));
+  var gates=l.filter(function(q){return q.gate&&val(q.id)<67});
+  var low=l.filter(function(q){return val(q.id)<67});
+  var as=areas().map(function(a){return{id:a.id,name:a.name,s:areaScore(a.id)}}).sort(function(a,b){return a.s-b.s});
+  var stage=gates.length||state(as[0].s)==='broken'||total<45?0:(low.length||total<80?1:2);
+  var am={};as.forEach(function(a){am[a.id]=a.s});
+  var moves=low.slice().sort(function(a,b){return (b.gate?1:0)-(a.gate?1:0)||val(a.id)-val(b.id)||am[a.a]-am[b.a]});
+  return{total:Math.round(total),gates:gates,low:low,stage:stage,areas:as,am:am,moves:moves.slice(0,3),blind:l.filter(function(q){return ans[q.id]==='ns'})};
+}
+function traps(r){
+  var v=val,m=r.am,T=[];
+  function add(w,t,d){T.push({w:w,t:t,d:d})}
+  if(m.see>=50&&m.act<=m.see-25)add(5,'Watching without acting','You can see problems sooner than you can respond to them. More dashboards or sensors would widen that gap. Connect the signals you already have to a named action first.');
+  if(v('con1')<=33&&v('con2')<=33)add(6,'The hidden dependency','Important work leans on systems whose reach nobody has mapped, with no practiced fallback. A small outage can turn into a large one, and you would learn its size as it happened.');
+  if(v('dec1')<=33&&v('lrn2')<=67)add(4,'Local wins, same result','Teams improve their own area without agreeing on what limits the whole. Each project can succeed on its own terms while delivery and margin stay where they were.');
+  if(v('lrn1')<=33)add(3,'Fixes that wear off','You are getting faster at the same repair. That feels like progress, and it hides the cause that keeps producing the problem.');
+  if(m.change<=33)add(4.5,'Every change is a gamble','Knock-on effects show up after the fact and are hard to undo. Teams respond by avoiding change, which is how systems grow old.');
+  if(v('dec2')<=33)add(3.5,'The problem between two teams','Problems that sit inside one team get solved. Those that cross a boundary wait, because solving them is nobody’s job.');
+  if(v('see1')<=33)add(3.2,'Steering by old news','By the time you hear of a problem it has already spread. Reactions to late information tend to overshoot, then need correcting themselves.');
+  return T.sort(function(a,b){return b.w-a.w}).slice(0,2);
+}
+var STAGE=[
+ {n:'Stabilize',h:'Stabilize first. Automation would speed up the wrong things.',
+  d:'There are gaps underneath your loop that automation would amplify. Hold off on new automation or AI that acts by itself until they are closed.',s:'Close the gaps that let one failure spread'},
+ {n:'Automate',h:'You are ready to automate, with a person approving.',
+  d:'The foundations hold. Choose one workflow, automate the routine steps, and keep a person approving anything that is hard to reverse. Close any remaining gaps as you go.',s:'One workflow at a time, a person approving'},
+ {n:'Scale',h:'Your loop holds. You can extend what already works.',
+  d:'Problems surface, get decided, get fixed and stay fixed. You can give systems more room to act within limits you set. Keep checking the end result as well as the activity.',s:'Extend what works, within set limits'}
+];
+function join(l){return l.length<2?l.join(''):l.slice(0,-1).join(', ')+' and '+l[l.length-1]}
+function results(){
+  var r=evaluate(),S=STAGE[r.stage],T=traps(r),w=r.areas[0],h='';
+  var weak=r.areas.filter(function(a){return a.s<67});
+  if(r.stage===0&&!r.gates.length)S={n:S.n,h:S.h,d:'The foundations underneath hold, but the loop on top is weak: problems are not reliably seen, decided, acted on or learned from. Automating now would lock that in, so repair the loop first.'};
+  h+='<h1 id="rh">'+S.h+'</h1><p class="lead">'+S.d+'</p>';
+  h+='<ol class="track">'+STAGE.map(function(s,i){return '<li class="'+(i<r.stage?'done':i===r.stage?'now':'')+'"'+(i===r.stage?' aria-current="step"':'')+'><strong>'+s.n+'</strong>'+s.s+'</li>'}).join('')+'</ol>';
+  h+='<div class="rg"><div class="map">'+loopSVG()+foundation()+'</div><div>';
+  h+='<div class="sec"><h2>'+(weak.length?'Where it breaks':'What the loop shows')+'</h2>';
+  h+='<p>'+(weak.length?'Weakest first: '+join(weak.slice(0,3).map(function(a){return a.name}))+'. ':'Every area holds. ')+'Your overall score is '+r.total+' out of 100, but one weak link matters more than the average.</p>';
+  T.forEach(function(t){h+='<div class="trap"><h3>'+t.t+'</h3><p>'+t.d+'</p></div>'});
+  h+='</div>';
+  if(r.stage===0&&r.gates.length)h+='<div class="sec"><h2>Close these before you automate</h2><ul class="plain">'+r.gates.map(function(q){return '<li>'+q.gap+'</li>'}).join('')+'</ul></div>';
+  h+='</div></div>';
+  if(r.moves.length){
+    h+='<div class="sec"><h2>'+(r.moves.length===1?'Your next move':'Your first '+(r.moves.length===2?'two':'three')+' moves')+'</h2><ol class="moves">'+r.moves.map(function(q){
+      return '<li class="move"><div><h3>'+q.gap+'</h3><p>'+(ans[q.id]==='ns'?'You answered “Not sure”, so confirm the facts first. Then: '+q.move.charAt(0).toLowerCase()+q.move.slice(1):q.move)+'</p></div></li>'}).join('')+'</ol></div>';
+  }
+  if(r.blind.length)h+='<div class="sec"><h2>Your blind spots</h2><p>You were not sure about '+(r.blind.length===1?'one question':r.blind.length+' questions')+'. We count those as gaps, because a risk nobody can describe is a risk nobody is managing. Ask a colleague in another team:</p><ul class="plain" style="margin-top:10px">'+r.blind.map(function(q){return '<li>'+q.t+'</li>'}).join('')+'</ul></div>';
+  h+='<div class="cta"><h2>Talk it through with a senior technology leader</h2><p>'+(weak.length?'Bring this result to a free 30-minute call. We will start with your weakest area, “'+w.name+'”, and what it would take to close it.':'Bring this result to a free 30-minute call and talk through what to extend first.')+'</p><div class="acts"><a class="btn" id="book" href="https://stragentech.com/#contact">Book a free call</a><button class="btn alt" type="button" id="copy">Copy summary</button><button class="btn alt" type="button" id="print">Print or save as PDF</button><button class="btn alt" type="button" id="back">Change my answers</button></div><p class="msg" id="cmsg" role="status" style="margin:12px 0 0"></p></div>';
+  h+='<details><summary>How this is scored, and what it can’t tell you</summary><p>Each answer scores 0, 33, 67 or 100, and “Not sure” scores 0. An area holds at 67 or above.</p><ul><li>Stabilize: any of the questions on dependencies, fallback, ownership or reversing a change'+(plant()?', or any plant boundary question,':'')+' scores below 67, any area is broken (33 or below), or the overall score is below 45. Strong answers elsewhere can’t offset these.</li><li>Automate: none of those apply.</li><li>Scale: every answer scores 67 or more, and the overall score is 80 or more.</li></ul><p>The cut-offs are our judgment, not a validated benchmark. The loop draws on systems-thinking work on feedback and delay, especially Donella Meadows’ “Leverage Points”.'+(plant()?' The plant questions reflect common guidance such as NIST SP 800-82. They are a starting point, not a security audit or a compliance assessment.':'')+' One person’s answers show one view, so ask someone in another team to take it and compare.</p></details>';
+  $('results').innerHTML=h;
+  $('quiz').style.display='none';$('results').style.display='block';
+  window.scrollTo(0,0);$('results').focus({preventScroll:true});
+  if(!done){done=true;ga('tool_complete',{tool:'systems_check'})}
+  $('book').onclick=function(){ga('cta_click',{label:'systems_check_results'})};
+  $('print').onclick=function(){window.print()};
+  $('back').onclick=function(){$('results').style.display='none';$('quiz').style.display='';live();window.scrollTo(0,0)};
+  $('copy').onclick=function(){
+    var L=['Systems-Thinking Readiness Check','Stage: '+S.n+' (overall '+r.total+'/100)','',S.d,'','Areas:'].concat(areas().map(function(a){return '- '+a.name+': '+WORD[state(areaScore(a.id))]}));
+    if(r.moves.length)L=L.concat(['','First moves:'],r.moves.map(function(q,i){return (i+1)+'. '+q.gap+': '+q.move}));
+    L.push('','stragentech.com/systems-check.html');
+    var ok=function(){$('cmsg').textContent='Summary copied.'},no=function(){$('cmsg').textContent='Your browser blocked copying. Use Print or save as PDF instead.'};
+    try{navigator.clipboard.writeText(L.join('\n')).then(ok,no)}catch(e){no()}
+  };
+}
+$('form').addEventListener('change',function(e){if(e.target.name){ans[e.target.name]=e.target.value==='ns'?'ns':+e.target.value;live();$('msg').textContent=''}});
+$('form').addEventListener('submit',function(e){e.preventDefault();
+  var miss=qs().filter(function(q){return ans[q.id]===undefined});
+  if(miss.length){$('msg').textContent=miss.length===1?'One question left. Pick “Not sure” if you don’t know.':miss.length+' questions left. Pick “Not sure” where you don’t know.';
+    var f=$('f-'+miss[0].id);f.scrollIntoView({block:'center'});f.querySelector('input').focus({preventScroll:true});return}
+  results();
+});
+$('plant').addEventListener('change',function(){renderForm();live()});
+if(/[?&]plant=1/.test(location.search))$('plant').checked=true;
+function isDark(){return document.documentElement.getAttribute('data-theme')==='dark'}
+function lab(){$('theme').textContent=isDark()?'Light':'Dark';$('theme').setAttribute('aria-label','Switch to '+(isDark()?'light':'dark')+' theme')}
+$('theme').onclick=function(){var t=isDark()?'light':'dark';document.documentElement.setAttribute('data-theme',t);try{localStorage.setItem('stragentech-theme',t)}catch(e){}lab()};
+lab();renderForm();live();
+})();
+</script>
+</body>
+</html>
