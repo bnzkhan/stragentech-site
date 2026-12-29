@@ -1,35 +1,63 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-JY4954SHKF"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-JY4954SHKF');
+</script>
+<script>(function(){var t=null;try{t=localStorage.getItem('stragentech-theme')}catch(e){}if(t==='dark'||(!t&&window.matchMedia('(prefers-color-scheme:dark)').matches)){document.documentElement.setAttribute('data-theme','dark');}})();</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Systems-Thinking Readiness Check | Stragentech</title>
 <meta name="description" content="Twelve questions on how problems travel through your business. See where the loop breaks, what to fix first, and whether you are ready to automate. No signup.">
-<link rel="canonical" href="https://stragentech.com/systems-check.html">
-<script>
-(function(){try{var t=localStorage.getItem('stragentech-theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}})();
-</script>
+<link rel="canonical" href="https://www.stragentech.com/systems-check.html">
+<link rel="icon" type="image/x-icon" href="favicon.ico">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=DM+Sans:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#f8f9fb;--card:#fff;--ink:#0d1117;--body:#3f4757;--muted:#5f6878;--line:#dfe3e9;--line2:#c3cad4;
---teal:#00b87a;--tealtx:#00714b;--tealbg:#e8faf3;--amber:#c97a08;--ambertx:#8a5200;--red:#cf4436;--redtx:#a93226;--btn:#0d1117;--btntx:#fff;
---serif:'Instrument Serif',Georgia,serif;--sans:'DM Sans',system-ui,sans-serif}
-[data-theme="dark"]{--bg:#0d1117;--card:#151b24;--ink:#f3f5f8;--body:#c4cad4;--muted:#98a1b0;--line:#28303c;--line2:#3d4756;
---tealtx:#3ddba6;--tealbg:#0f2a22;--amber:#e7a13a;--ambertx:#f0b55e;--red:#ea6c5e;--redtx:#f58d81;--btn:#00b87a;--btntx:#07130e}
+/* Site tokens (same values as the other tool pages) */
+:root{--white:#ffffff;--off-white:#f0f2f5;--gray-50:#f3f4f7;--gray-100:#e8eaee;--gray-200:#d0d4dc;--gray-400:#4b5563;--gray-600:#1f2937;--gray-800:#1e2333;
+--ink:#0d1117;--teal:#00b87a;--teal-dark:#008f5e;--teal-pale:#e8faf3;--teal-mid:#b3edd9;--amber:#b3691a;--red:#c53030;
+--font-serif:'Instrument Serif',serif;--font-body:'DM Sans',sans-serif;--font-mono:'JetBrains Mono',monospace;--max-w:1080px;
+/* Page aliases mapped onto site tokens */
+--bg:var(--white);--card:var(--white);--body:var(--gray-600);--muted:var(--gray-400);--line:var(--gray-100);--line2:var(--gray-200);
+--tealbg:var(--teal-pale);--btn:var(--ink);--btntx:var(--white);--serif:var(--font-serif);--sans:var(--font-body);
+/* Text-safe variants (no site equivalent passes 4.5:1 as body text) */
+--tealtx:#00714b;--ambertx:#8a5200;--redtx:#a93226}
+[data-theme="dark"]{--white:#0d1117;--off-white:#161b22;--gray-50:#1c2128;--gray-100:#2d333b;--gray-200:#444c56;--gray-400:#8b949e;--gray-600:#c9d1d9;--gray-800:#e6edf3;--ink:#f0f6fc;--teal-pale:rgba(0,184,122,0.1);--teal-mid:rgba(0,184,122,0.28);
+--card:var(--off-white);--tealtx:#3ddba6;--amber:#e7a13a;--ambertx:#f0b55e;--red:#ea6c5e;--redtx:#f58d81;--btn:var(--teal);--btntx:#0d1117}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{font-family:var(--sans);font-size:17px;line-height:1.6;color:var(--body);background:var(--bg);-webkit-font-smoothing:antialiased}
 a{color:var(--tealtx)}
 :focus-visible{outline:3px solid var(--teal);outline-offset:3px;border-radius:4px}
-.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
-header{border-bottom:1px solid var(--line);background:var(--card)}
-header .wrap{display:flex;align-items:center;justify-content:space-between;min-height:64px;gap:16px}
-.brand{font-weight:600;color:var(--ink);text-decoration:none;letter-spacing:.01em}
-.brand b{color:var(--tealtx);font-weight:600}
-.hnav{display:flex;gap:18px;align-items:center;font-size:15px}
-.hnav a{color:var(--body);text-decoration:none}.hnav a:hover{text-decoration:underline}
-.theme{background:none;border:1px solid var(--line2);border-radius:6px;color:var(--body);font:inherit;font-size:14px;padding:6px 12px;cursor:pointer}
+.wrap{max-width:var(--max-w);margin:0 auto;padding:0 24px}
+/* ── NAV (shared with other tool pages) ── */
+nav{background:rgba(255,255,255,0.94);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--gray-100);padding:0 32px;position:sticky;top:0;z-index:200;}
+.nav-inner{max-width:var(--max-w);margin:0 auto;display:flex;align-items:center;justify-content:space-between;height:72px;}
+.nav-brand{display:flex;align-items:center;gap:10px;text-decoration:none;}
+.nav-brand-img{height:44px;width:auto;display:block;}
+.nav-brand-img.dark-logo{display:none;}
+[data-theme="dark"] .nav-brand-img.light-logo{display:none;}
+[data-theme="dark"] .nav-brand-img.dark-logo{display:block;}
+.nav-brand-sub{font-family:var(--font-mono);font-size:11px;color:var(--gray-400);white-space:nowrap;}
+.nav-links{display:flex;align-items:center;gap:4px;list-style:none;}
+.nav-links a{font-family:var(--font-mono);font-size:12px;color:var(--gray-600);text-decoration:none;padding:6px 12px;border-radius:5px;transition:all .18s;}
+.nav-links a:hover{color:var(--teal);background:var(--teal-pale);}
+.nav-cta{background:var(--ink)!important;color:var(--white)!important;padding:7px 14px!important;border-radius:5px;font-weight:600;}
+.theme-toggle{background:none;border:1px solid var(--gray-200);border-radius:6px;cursor:pointer;padding:6px 8px;color:var(--gray-600);display:flex;align-items:center;justify-content:center;transition:border-color .18s,color .18s;flex-shrink:0;margin-left:4px;}
+.theme-toggle:hover{border-color:var(--teal);color:var(--teal);}
+.theme-toggle .icon-sun{display:none;}
+[data-theme="dark"] .theme-toggle .icon-moon{display:none;}
+[data-theme="dark"] .theme-toggle .icon-sun{display:block;}
+[data-theme="dark"] nav{background:rgba(13,17,23,0.95)!important;}
+[data-theme="dark"] .nav-links a:hover{background:rgba(255,255,255,0.06);}
+[data-theme="dark"] .nav-cta{background:var(--teal)!important;color:#0d1117!important;}
+@media(max-width:480px){.nav-brand-sub{display:none;}nav{padding:0 16px;}.nav-brand-img{height:36px;}}
 h1,h2,h3.serif{font-family:var(--serif);font-weight:400;color:var(--ink);line-height:1.1;text-wrap:balance}
 h1{font-size:clamp(2.4rem,5vw,3.9rem);max-width:15ch}
 .intro{padding:56px 0 36px}
@@ -85,19 +113,46 @@ svg text{font-family:var(--sans)}
 .acts{display:flex;gap:12px;flex-wrap:wrap}
 details{margin-top:36px;border-top:1px solid var(--line2);padding-top:16px;max-width:760px}
 summary{cursor:pointer;font-weight:600;color:var(--ink)}details p,details li{margin-top:10px;font-size:16px}details ul{padding-left:20px}
-footer{border-top:1px solid var(--line);padding:26px 0;font-size:15px;color:var(--muted)}
+/* ── FOOTER (shared with other tool pages) ── */
+footer{border-top:1px solid var(--gray-100);padding:40px 32px 22px;}
+[data-theme="dark"] footer{background:#0a0e14;}
+.footer-cols{max-width:var(--max-w);margin:0 auto;display:grid;grid-template-columns:repeat(3,1fr);gap:24px;padding-bottom:26px;border-bottom:1px solid var(--gray-100);margin-bottom:18px;}
+.footer-col-title{font-family:var(--font-mono);font-size:11px;letter-spacing:1px;text-transform:uppercase;color:var(--teal);margin-bottom:10px;}
+.footer-col a{display:block;font-size:13px;color:var(--gray-600);text-decoration:none;padding:4px 0;font-weight:300;}
+.footer-col a:hover{color:var(--teal);}
+@media(max-width:760px){.footer-cols{grid-template-columns:1fr 1fr;}}
+@media(max-width:480px){.footer-cols{grid-template-columns:1fr;}footer{padding:32px 16px 20px;}}
+.footer-fineprint{max-width:var(--max-w);margin:0 auto 16px;font-size:11.5px;color:var(--gray-400);line-height:1.7;font-weight:300;}
+.footer-inner{max-width:var(--max-w);margin:0 auto;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;}
+.footer-copy{font-family:var(--font-mono);font-size:11px;color:var(--gray-400);}
+.footer-links{display:flex;gap:16px;}
+.footer-links a{font-family:var(--font-mono);font-size:11px;color:var(--gray-400);text-decoration:none;}
+.footer-links a:hover{color:var(--teal);}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 @media(max-width:900px){.grid,.rg{grid-template-columns:minmax(0,1fr);gap:28px}.side{display:none}.intro{padding:36px 0 20px}.rg .map{max-width:420px}}
 @media(max-width:520px){.wrap{padding:0 16px}.hide-s{display:none}.track li{font-size:14px}.track strong{font-size:16px}.cta{padding:22px 18px}.btn{width:100%;text-align:center}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-@media print{header,.acts,.cta,footer{display:none}body{background:#fff;font-size:12pt}#results{display:block!important;padding:0}.trap,.move{break-inside:avoid}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+@media print{nav,.acts,.cta,footer{display:none}body{background:#fff;font-size:12pt}#results{display:block!important;padding:0}.trap,.move{break-inside:avoid}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
 </style>
 </head>
 <body>
-<header><div class="wrap">
-  <a class="brand" href="https://stragentech.com">STRAGEN<b>TECH</b></a>
-  <nav class="hnav" aria-label="Main"><a href="https://stragentech.com/tools.html">All free tools</a><a class="hide-s" href="https://stragentech.com/#contact">Contact</a><button class="theme" id="theme" type="button">Dark</button></nav>
-</div></header>
+<nav>
+  <div class="nav-inner">
+    <a href="https://www.stragentech.com" class="nav-brand">
+      <img src="assets/logo-horiz-lrg.png" alt="Stragentech" class="nav-brand-img light-logo">
+      <img src="assets/logo-horiz-lrg-dark.png" alt="Stragentech" class="nav-brand-img dark-logo">
+      <span class="nav-brand-sub">/ systems-thinking check</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="tools.html">← Tools</a></li>
+      <li><a href="https://calendar.app.google/gSTNDgChThJVdzh8A" target="_blank" rel="noopener" class="nav-cta">Book a Call</a></li>
+    </ul>
+    <button class="theme-toggle" id="theme" type="button" aria-label="Toggle dark mode">
+      <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+    </button>
+  </div>
+</nav>
 
 <main class="wrap">
 <div id="quiz">
@@ -114,7 +169,41 @@ footer{border-top:1px solid var(--line);padding:26px 0;font-size:15px;color:var(
 </div>
 <section id="results" tabindex="-1" aria-label="Your results"></section>
 </main>
-<footer><div class="wrap">Built by <a href="https://stragentech.com">Stragentech</a>, a fractional CTO practice led by Bilal Khan.</div></footer>
+<footer>
+  <div class="footer-cols">
+    <div class="footer-col">
+      <div class="footer-col-title">Tech Debt Suite</div>
+      <a href="tech-debt-calculator.html">Cost Calculator</a>
+      <a href="tech-debt-assessment.html">Assessment Scorecard</a>
+      <a href="tech-debt-velocity.html">Velocity Impact</a>
+      <a href="tech-debt-roi.html">Refactoring ROI</a>
+    </div>
+    <div class="footer-col">
+      <div class="footer-col-title">Incident Cost Suite</div>
+      <a href="incident-cost.html">Overview</a>
+      <a href="incident-cost-calculator.html">Incident Cost Calculator</a>
+      <a href="incident-cost-index.html">Cost Index</a>
+      <a href="incident-cost-glossary.html">Glossary</a>
+    </div>
+    <div class="footer-col">
+      <div class="footer-col-title">More Tools &amp; Insights</div>
+      <a href="oi-scorecard.html">OI Readiness Scorecard</a>
+      <a href="legacy-risk-xray.html">Legacy Risk X-ray</a>
+      <a href="fractional-cto-cost-calculator.html">Fractional CTO Cost Calculator</a>
+      <a href="disaster-recovery-scorecard.html">Disaster Recovery Scorecard</a>
+      <a href="tools.html">All Free Tools →</a>
+    </div>
+  </div>
+  <p class="footer-fineprint">Stragentech.com is an independent resource, built by Stragentech, a fractional CTO practice led by Bilal Khan. Results come from fixed cut-offs applied to your own self-reported answers; they are not a validated benchmark, a security audit or a compliance assessment. Not affiliated with NIST.</p>
+  <div class="footer-inner">
+    <span class="footer-copy">© 2026 Stragentech.com. All rights reserved.</span>
+    <div class="footer-links">
+      <a href="tools.html">Tools</a>
+      <a href="index.html">Main Site</a>
+      <a href="https://linkedin.com/in/bilalakhan" target="_blank">LinkedIn ↗</a>
+    </div>
+  </div>
+</footer>
 
 <script>
 (function(){
@@ -314,7 +403,7 @@ $('form').addEventListener('submit',function(e){e.preventDefault();
 $('plant').addEventListener('change',function(){renderForm();live()});
 if(/[?&]plant=1/.test(location.search))$('plant').checked=true;
 function isDark(){return document.documentElement.getAttribute('data-theme')==='dark'}
-function lab(){$('theme').textContent=isDark()?'Light':'Dark';$('theme').setAttribute('aria-label','Switch to '+(isDark()?'light':'dark')+' theme')}
+function lab(){$('theme').setAttribute('aria-label','Switch to '+(isDark()?'light':'dark')+' theme')}
 $('theme').onclick=function(){var t=isDark()?'light':'dark';document.documentElement.setAttribute('data-theme',t);try{localStorage.setItem('stragentech-theme',t)}catch(e){}lab()};
 lab();renderForm();live();
 })();
